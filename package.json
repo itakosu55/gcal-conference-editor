@@ -26,7 +26,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@angular/cli": "^20.2.2",
+    "@angular/cli": "^22.3.2",
     "@google/clasp": "^3.0.6-alpha",
     "@types/google-apps-script": "^2.0.1",
     "@types/jest": "^30.0.0",
